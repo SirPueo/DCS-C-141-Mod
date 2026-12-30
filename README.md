@@ -94,15 +94,9 @@ It takes fuel from any boom tanker, such as DCS's KC-135 or the KC-24A in my [DC
 ### C-141C
 Between 1997 and 2001, 63 aircraft got digital flight deck displays, GPS and other new systems. On the outside the C-141C differs from the C-141B in its paint, antennas, missile warning sensors and flare dispensers.
 
-The best known one is 66-0177, the "Hanoi Taxi", which carried the first American prisoners of war out of Hanoi in February 1973 and made the last flight of any C-141 in 2006. Its livery comes with the mod.
-
 <img width="800" alt="C-141C in the Kingdom of Hawaii Ferris livery dropping flares" src="images/c-141c-flares.jpg" />
 
 <img width="800" alt="C-141C in the Kingdom of Hawaii Ferris livery" src="images/c-141c.jpg" />
-
-<img width="800" alt="The real Hanoi Taxi flying over the National Museum of the US Air Force" src="https://upload.wikimedia.org/wikipedia/commons/9/93/Hanoi_Taxi_over_NMUSAF.jpg" />
-
-*The real Hanoi Taxi over its future home, the National Museum of the US Air Force. Photo: [John Rossino, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hanoi_Taxi_over_NMUSAF.jpg), public domain*
 
 <img width="800" alt="C-141C taxiing at night with its taxi lights on" src="images/c-141c-night.jpg" />
 
