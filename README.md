@@ -23,7 +23,6 @@ This mod was made with generative AI. I used Claude, an AI model made by Anthrop
 - **Textures and liveries:** all of the paint
 - **Engine sounds:** generated for my DC-8 mod, not recorded
 - **Unit files:** the flight, engine, damage, light, refueling and flare settings
-- **Paint kit**
 - **Test missions**
 - **Documentation:** this readme
 
@@ -32,7 +31,6 @@ Claude worked from Lockheed's C-141A flight test report, C-141B handbooks, and p
 ## Features
 - Three variants, each with its own 3D model
 - 41 liveries, of which 4 come with the mod and 37 are in an optional pack
-- A paint kit with layered GIMP files for making your own
 - Boom refueling for the C-141B and C-141C, with a receptacle door that opens
 - Chaff and flares on the C-141C
 - Moving gear, flaps, control surfaces and spoilers, turning fans, and thrust reversers that open on landing
@@ -48,7 +46,6 @@ Claude worked from Lockheed's C-141A flight test report, C-141B handbooks, and p
 | --- | --- | --- |
 | `C-141_AI_v0.11.1.zip` | **Needed:** all three aircraft and the test missions | 189 MB |
 | `C-141_AI_v0.11.1_liveries.zip` | Optional: 37 more liveries | 189 MB |
-| `C-141_paint_kit.zip` | Optional: GIMP files for making liveries. This one does not go into the DCS folder | 63 MB |
 
 2. Close DCS. If you have an older version, move out any liveries you added yourself, then delete its `C-141A` folder from `Mods\aircraft`.
 3. Extract the mod into **C:\Users\Username\Saved Games\DCS**, then the livery pack into the same place. The `Mods` and `Missions` folders merge with the ones already there.
