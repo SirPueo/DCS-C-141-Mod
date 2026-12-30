@@ -124,9 +124,6 @@ Hits leave bullet holes and torn metal. The outer wings, engines, tailplane and 
 - NASA's telescope door is only painted on.
 - Every country can use every livery.
 
-### Paint Kit
-`C-141_paint_kit.zip` has layered GIMP files, maps of the textures, and a livery folder for each variant that you can fill with your own pictures. Start with the readme inside. Keep a copy of your liveries outside the mod folder, because updating the mod deletes them.
-
 ## Test Missions
 The missions are in **C:\Users\Username\Saved Games\DCS\Missions**. Start one and press F2 to watch.
 
