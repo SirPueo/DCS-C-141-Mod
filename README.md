@@ -8,7 +8,7 @@ You place these aircraft in the Mission Editor like an IL-76. **They are AI only
 
 **Current version: 0.11.1**
 
-<img width="800" alt="C-141A on the runway in DCS" src="images/c-141a-runway.jpg" />
+<img width="800" alt="C-141A in natural metal climbing out over Berlin" src="images/c-141a.jpg" />
 
 ## AI Usage Disclosure
 This mod was made with generative AI. I used Claude, an AI model made by Anthropic, for all versions.
@@ -46,7 +46,7 @@ Claude worked from Lockheed's C-141A flight test report, C-141B handbooks, and p
 
 | File | Holds | Size |
 | --- | --- | --- |
-| `C-141_AI_v0.11.1.zip` | **Needed:** all three aircraft and the test missions | 190 MB |
+| `C-141_AI_v0.11.1.zip` | **Needed:** all three aircraft and the test missions | 189 MB |
 | `C-141_AI_v0.11.1_liveries.zip` | Optional: 37 more liveries | 189 MB |
 | `C-141_paint_kit.zip` | Optional: GIMP files for making liveries. This one does not go into the DCS folder | 63 MB |
 
@@ -76,19 +76,29 @@ All three have four Pratt & Whitney TF33-P-7 engines with 20,250 lb of thrust ea
 ### C-141A
 The original version. In August 1965 it made the first paratroop drop from a jet. Its cargo hold often filled up long before the aircraft reached its weight limit, which led to the C-141B.
 
+<img width="800" alt="C-141A in natural metal just after takeoff" src="images/c-141a-takeoff.jpg" />
+
 ### C-141B
 From 1977 to 1982, 270 C-141As were made 23 ft 4 in longer and got a boom receptacle on top of the fuselage.
 
+<img width="800" alt="C-141B in European One camouflage on the runway" src="images/c-141b.jpg" />
+
+<img width="800" alt="C-141B in European One camouflage over the sea" src="images/c-141b-flight.jpg" />
+
 It takes fuel from any boom tanker, such as DCS's KC-135 or the KC-24A in my [DC-8 mod](https://github.com/SirPueo/DCS-DC-8-Mod). Give it the waypoint task Refueling, with a tanker nearby. If the Mission Editor does not offer that task, copy the aircraft from the mission "C-141B test 1".
 
-<img width="800" alt="C-141B taking fuel from a KC-24A" src="images/kc-24a-c-141.jpg" />
+<img width="800" alt="C-141B in the VIP livery taking fuel from a KC-24A" src="images/c-141b-refueling.jpg" />
 
-<img width="800" alt="The KC-24A's boom in the receptacle of a C-141B" src="images/kc-24a-refueling.jpg" />
+<img width="800" alt="C-141B refueling from a KC-24A, seen from below" src="images/c-141b-refueling-2.jpg" />
 
 ### C-141C
 Between 1997 and 2001, 63 aircraft got digital flight deck displays, GPS and other new systems. On the outside the C-141C differs from the C-141B in its paint, antennas, missile warning sensors and flare dispensers.
 
 The best known one is 66-0177, the "Hanoi Taxi", which carried the first American prisoners of war out of Hanoi in February 1973 and made the last flight of any C-141 in 2006. Its livery comes with the mod.
+
+<img width="800" alt="C-141C in the Kingdom of Hawaii Ferris livery dropping flares" src="images/c-141c-flares.jpg" />
+
+<img width="800" alt="C-141C in the Kingdom of Hawaii Ferris livery" src="images/c-141c.jpg" />
 
 <img width="800" alt="The real Hanoi Taxi flying over the National Museum of the US Air Force" src="https://upload.wikimedia.org/wikipedia/commons/9/93/Hanoi_Taxi_over_NMUSAF.jpg" />
 
@@ -99,7 +109,15 @@ The best known one is 66-0177, the "Hanoi Taxi", which carried the first America
 ### Damage
 Hits leave bullet holes and torn metal. The outer wings, engines, tailplane and fin can break off.
 
+| Bullet holes | An engine torn off |
+| --- | --- |
+| <img width="400" alt="C-141A with bullet holes across its wing" src="images/damage-holes.jpg" /> | <img width="400" alt="C-141A falling away after losing an engine" src="images/damage-engine.jpg" /> |
+
 ## Liveries
+| C-141A in MAC white and grey | C-141A as NASA 714 |
+| --- | --- |
+| <img width="400" alt="C-141A in MAC white and grey on the runway" src="images/c-141a-runway.jpg" /> | <img width="400" alt="C-141A in the NASA 714 Kuiper Airborne Observatory livery at dusk" src="images/livery-nasa-714.jpg" /> |
+
 | Aircraft | With the mod | In the optional pack |
 | --- | --- | --- |
 | C-141A | MAC white and grey | First prototype (1963), natural metal (1966), Apollo 11 (1969), Operation Homecoming (1973), tan test scheme (1978), NASA 714 Kuiper Airborne Observatory (about 1990, and 1995), Edwards flight test (1997), United Nations, Generic grey, Generic white, Antegria, Kolechia, United Federation, Kingdom of Hawaii (grey, Ferris) |
